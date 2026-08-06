@@ -1,0 +1,6 @@
+{
+  "name": "Omborxona Boshqaruv Tizimi",
+  "description": "Savdo markazi omborxonasida tovarlarni hisobga olish, kirim-chiqim va QR/shtrix-kod skanerlash tizimi",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
